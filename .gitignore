@@ -54,3 +54,4 @@ next-env.d.ts
 # local paper drafts (kept outside version control)
 /docs/research-paper.md
 /docs/research-paper-ieee.tex
+/docs/research-paper-ieee.pdf
